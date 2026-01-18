@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Burger Landing + AOS</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+<body>
+
+
+  <header class="header" data-aos="fade-down">
+    <div class="container">
+      <h2 class="logo">BurgerTown</h2>
+    </div>
+  </header>
+
+  
+  <section class="hero" data-aos="fade-up">
+    <div class="container hero-content">
+      <h1>BurgerTown</h1>
+      <p>Вкусные бургеры, пицца и снеки 🍔🍕</p>
+
+      <img class="hero-img"
+        src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=1200"
+        alt="burger"
+        data-aos="zoom-in"
+      />
+
+      <div class="scroll-block" data-aos="fade-up">
+        <p>SCROLL DOWN</p>
+        <button id="scrollDownBtn">↓</button>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="burgers" data-aos="fade-up">
+    <div class="container">
+      <h2>Меню: Бургеры</h2>
+
+      <div class="cards">
+        <div class="card" data-aos="fade-right">
+          <h3>Classic Burger</h3>
+          <p>Говядина + сыр + салат</p>
+          <span>1990 ₸</span>
+        </div>
+
+        <div class="card" data-aos="fade-left">
+          <h3>Cheese Burger</h3>
+          <p>Больше сыра 😍</p>
+          <span>2190 ₸</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="pizza" data-aos="fade-up">
+    <div class="container">
+      <h2>Меню: Пицца</h2>
+
+      <div class="cards">
+        <div class="card" data-aos="fade-right">
+          <h3>Pepperoni</h3>
+          <p>Сыр + колбаса пепперони</p>
+          <span>2590 ₸</span>
+        </div>
+
+        <div class="card" data-aos="fade-left">
+          <h3>4 Сыра</h3>
+          <p>Для любителей сыра 🧀</p>
+          <span>2790 ₸</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="snacks" data-aos="fade-up">
+    <div class="container">
+      <h2>Снеки</h2>
+
+      <div class="cards">
+        <div class="card" data-aos="zoom-in">
+          <h3>Картошка фри</h3>
+          <p>Хрустящая и вкусная</p>
+          <span>790 ₸</span>
+        </div>
+
+        <div class="card" data-aos="zoom-in">
+          <h3>Наггетсы</h3>
+          <p>8 штук</p>
+          <span>990 ₸</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="reviews" data-aos="fade-up">
+    <div class="container">
+      <h2>Отзывы</h2>
+
+      <div class="reviews">
+        <div class="review" data-aos="flip-left">
+          <p>Очень вкусно! 🔥</p>
+          <span>- Алина</span>
+        </div>
+
+        <div class="review" data-aos="flip-left">
+          <p>Доставка быстрая 🚀</p>
+          <span>- Данияр</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="section" id="contact" data-aos="fade-up">
+    <div class="container">
+      <h2>Контакты</h2>
+
+      <form class="form" data-aos="fade-up">
+        <input type="text" placeholder="Имя" required />
+        <input type="tel" placeholder="Телефон" required />
+        <button type="submit">Отправить</button>
+      </form>
+    </div>
+  </section>
+
+  
+  <footer class="footer" data-aos="fade-up">
+    <div class="container">
+      <p>© 2026 BurgerTown</p>
+    </div>
+  </footer>
+
+  
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
